@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Двухточечная перспектива — Интерактив</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Двухточечная перспектива — Интерактив</h1>
+      <p class="subtitle">
+        Двигайте <strong>Точки схода A и B</strong> или поднимайте/опускайте
+        <strong>линию горизонта</strong> (ползунками или прямо мышкой на
+        холсте).
+      </p>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="scene"></canvas>
+    </div>
+
+    <div class="controls">
+      <div class="control-group">
+        <div class="control-header">
+          <span class="badge-a">Точка схода A (левая)</span>
+          <span id="valA">15%</span>
+        </div>
+        <input
+          type="range"
+          id="sliderA"
+          min="3"
+          max="44"
+          step="0.5"
+          value="15"
+        />
+      </div>
+
+      <div class="control-group">
+        <div class="control-header">
+          <span class="badge-b">Точка схода B (правая)</span>
+          <span id="valB">85%</span>
+        </div>
+        <input
+          type="range"
+          id="sliderB"
+          class="slider-b"
+          min="56"
+          max="97"
+          step="0.5"
+          value="85"
+        />
+      </div>
+
+      <div class="control-group">
+        <div class="control-header">
+          <span class="badge-h">Линия горизонта (высота)</span>
+          <span id="valH">28%</span>
+        </div>
+        <input
+          type="range"
+          id="sliderH"
+          class="slider-h"
+          min="8"
+          max="92"
+          step="0.5"
+          value="28"
+        />
+      </div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="showRays" checked />
+        <label for="showRays">Показывать лучи построения</label>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
